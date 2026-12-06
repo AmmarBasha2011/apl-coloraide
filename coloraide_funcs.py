@@ -1,6 +1,6 @@
 """مولّد تلقائياً — مكتبة coloraide لـ APL.
 
-مكتبة coloraide للغة APL.
+مكتبة coloraide — مكتبة coloraide للغة APL للغة APL.
 
 كل الأسماء وُلّدت آلياً من معرّفات الحزمة الحقيقية coloraide، وتُرجم كل اسم إلى مسار
 Python كامل. كل عنصر يشير إلى كائن Python حقيقي في الحزمة.
@@ -62,7 +62,6 @@ COLORAIDE_FUNCS = {
     "كولوريد_الجيبرا_سولف_بولي": "coloraide.algebra.solve_poly",
     "كولوريد_الجيبرا_سولف_تنصيف": "coloraide.algebra.solve_bisect",
     "كولوريد_الجيبرا_سولف_نيوتون": "coloraide.algebra.solve_newton",
-    "كولوريد_الجيبرا_سولف_يلينويس": "coloraide.algebra.solve_illinois",
     "كولوريد_الجيبرا_شاب": "coloraide.algebra.shape",
     "كولوريد_الجيبرا_ضبط_برينتوبتيونس": "coloraide.algebra.set_printoptions",
     "كولوريد_الجيبرا_ضرب_مصفوفات": "coloraide.algebra.matmul",
@@ -566,29 +565,6 @@ COLORAIDE_FUNCS = {
     "كولوريد_سباسيس_مش_مش_فروم_أساس": "coloraide.spaces.msh.Msh.from_base",
     "كولوريد_سباسيس_مش_مش_ليغتنيس_اسم": "coloraide.spaces.msh.Msh.lightness_name",
     "كولوريد_سباسيس_مش_مش_نورماليز": "coloraide.spaces.msh.Msh.normalize",
-    "كولوريد_سباسيس_مونسيل_إلى_بولار": "coloraide.spaces.munsell.to_polar",
-    "كولوريد_سباسيس_مونسيل_بلان_كسي": "coloraide.spaces.munsell.plane_xy",
-    "كولوريد_سباسيس_مونسيل_جويس_هوي_تشروما": "coloraide.spaces.munsell.guess_hue_chroma",
-    "كولوريد_سباسيس_مونسيل_سطر_بوينت": "coloraide.spaces.munsell.line_point",
-    "كولوريد_سباسيس_مونسيل_قيمة_إلى_ي": "coloraide.spaces.munsell.value_to_y",
-    "كولوريد_سباسيس_مونسيل_كسيز_إلى_مونسيل": "coloraide.spaces.munsell.xyz_to_munsell",
-    "كولوريد_سباسيس_مونسيل_لوكات_بلان": "coloraide.spaces.munsell.locate_plane",
-    "كولوريد_سباسيس_مونسيل_مونسيل": "coloraide.spaces.munsell.Munsell",
-    "كولوريد_سباسيس_مونسيل_مونسيل_إلى_أساس": "coloraide.spaces.munsell.Munsell.to_base",
-    "كولوريد_سباسيس_مونسيل_مونسيل_إلى_كسيز": "coloraide.spaces.munsell.munsell_to_xyz",
-    "كولوريد_سباسيس_مونسيل_مونسيل_إلى_نص": "coloraide.spaces.munsell.Munsell.to_string",
-    "كولوريد_سباسيس_مونسيل_مونسيل_إلى_نوتاتيون": "coloraide.spaces.munsell.munsell_to_notation",
-    "كولوريد_سباسيس_مونسيل_مونسيل_طابق": "coloraide.spaces.munsell.Munsell.match",
-    "كولوريد_سباسيس_مونسيل_مونسيل_فروم_أساس": "coloraide.spaces.munsell.Munsell.from_base",
-    "كولوريد_سباسيس_مونسيل_مونسيل_ليغتنيس_اسم": "coloraide.spaces.munsell.Munsell.lightness_name",
-    "كولوريد_سباسيس_مونسيل_مونسيل_ناميس": "coloraide.spaces.munsell.Munsell.names",
-    "كولوريد_سباسيس_مونسيل_مونسيل_نورماليز": "coloraide.spaces.munsell.Munsell.normalize",
-    "كولوريد_سباسيس_مونسيل_مونسيل_هل_اتشروماتيك": "coloraide.spaces.munsell.Munsell.is_achromatic",
-    "كولوريد_سباسيس_مونسيل_ميد_سطر": "coloraide.spaces.munsell.mid_line",
-    "كولوريد_سباسيس_مونسيل_نوتاتيون_إلى_مونسيل": "coloraide.spaces.munsell.notation_to_munsell",
-    "كولوريد_سباسيس_مونسيل_نورماليز_انجل": "coloraide.spaces.munsell.normalize_angle",
-    "كولوريد_سباسيس_مونسيل_ي_إلى_قيمة": "coloraide.spaces.munsell.y_to_value",
-    "كولوريد_سباسيس_مونسيل_ينتيربولات_كسي": "coloraide.spaces.munsell.interpolate_xy",
     "كولوريد_سباسيس_هبلوف_HP_لوف": "coloraide.spaces.hpluv.HPLuv",
     "كولوريد_سباسيس_هبلوف_HP_لوف_إلى_أساس": "coloraide.spaces.hpluv.HPLuv.to_base",
     "كولوريد_سباسيس_هبلوف_HP_لوف_راديال_اسم": "coloraide.spaces.hpluv.HPLuv.radial_name",
@@ -1460,17 +1436,6 @@ COLORAIDE_CONSTS = {
     "كولوريد_سباسيس_مش_TYPE_تشيكينج": "coloraide.spaces.msh.TYPE_CHECKING",
     "كولوريد_سباسيس_مش_مش_BASE": "coloraide.spaces.msh.Msh.BASE",
     "كولوريد_سباسيس_مش_مش_NAME": "coloraide.spaces.msh.Msh.NAME",
-    "كولوريد_سباسيس_مونسيل_FLG_ANGLE": "coloraide.spaces.munsell.FLG_ANGLE",
-    "كولوريد_سباسيس_مونسيل_HUE_ANGLE": "coloraide.spaces.munsell.HUE_ANGLE",
-    "كولوريد_سباسيس_مونسيل_HUE_LINES": "coloraide.spaces.munsell.HUE_LINES",
-    "كولوريد_سباسيس_مونسيل_HUE_STEP": "coloraide.spaces.munsell.HUE_STEP",
-    "كولوريد_سباسيس_مونسيل_NUM": "coloraide.spaces.munsell.NUM",
-    "كولوريد_سباسيس_مونسيل_TAU": "coloraide.spaces.munsell.TAU",
-    "كولوريد_سباسيس_مونسيل_TYPE_تشيكينج": "coloraide.spaces.munsell.TYPE_CHECKING",
-    "كولوريد_سباسيس_مونسيل_XC": "coloraide.spaces.munsell.XC",
-    "كولوريد_سباسيس_مونسيل_YC": "coloraide.spaces.munsell.YC",
-    "كولوريد_سباسيس_مونسيل_مونسيل_BASE": "coloraide.spaces.munsell.Munsell.BASE",
-    "كولوريد_سباسيس_مونسيل_مونسيل_NAME": "coloraide.spaces.munsell.Munsell.NAME",
     "كولوريد_سباسيس_هبلوف_FLG_ANGLE": "coloraide.spaces.hpluv.FLG_ANGLE",
     "كولوريد_سباسيس_هبلوف_HP_لوف_BASE": "coloraide.spaces.hpluv.HPLuv.BASE",
     "كولوريد_سباسيس_هبلوف_HP_لوف_NAME": "coloraide.spaces.hpluv.HPLuv.NAME",
@@ -1502,8 +1467,6 @@ COLORAIDE_CONSTS = {
     "كولوريد_سباسيس_هكت_HCT_BASE": "coloraide.spaces.hct.HCT.BASE",
     "كولوريد_سباسيس_هكت_HCT_NAME": "coloraide.spaces.hct.HCT.NAME",
     "كولوريد_سباسيس_هكت_K": "coloraide.spaces.hct.K",
-    "كولوريد_سباسيس_هكت_ادابتيد_COEF": "coloraide.spaces.hct.ADAPTED_COEF",
-    "كولوريد_سباسيس_هكت_ادابتيد_COEF_INV": "coloraide.spaces.hct.ADAPTED_COEF_INV",
     "كولوريد_سباسيس_هوب_FLG_ANGLE": "coloraide.spaces.hwb.FLG_ANGLE",
     "كولوريد_سباسيس_هوب_HWB_BASE": "coloraide.spaces.hwb.HWB.BASE",
     "كولوريد_سباسيس_هوب_HWB_GAMUT_CHECK": "coloraide.spaces.hwb.HWB.GAMUT_CHECK",
@@ -1628,7 +1591,6 @@ COLORAIDE_CONSTS = {
     "كولوريد_سباسيس_يكتكب_I_كت_كب_ديناميك_RANGE": "coloraide.spaces.ictcp.ICtCp.DYNAMIC_RANGE",
     "كولوريد_سباسيس_يكتكب_YW": "coloraide.spaces.ictcp.YW",
     "كولوريد_سباسيس_يكتكب_كس_TYPE_تشيكينج": "coloraide.spaces.ictcp.css.TYPE_CHECKING",
-    "كولوريد_سبيكتروم_FLAT_ANGLE": "coloraide.spectrum.FLAT_ANGLE",
     "كولوريد_فيلتيرس_TYPE_تشيكينج": "coloraide.filters.TYPE_CHECKING",
     "كولوريد_فيلتيرس_صفّي_NAME": "coloraide.filters.Filter.NAME",
     "كولوريد_فيلتيرس_صفّي_افتراضي_SPACE": "coloraide.filters.Filter.DEFAULT_SPACE",
@@ -1737,12 +1699,12 @@ COLORAIDE_CONSTS = {
     "كولوريد_ينتيربولات_ينتيربولات_NAME": "coloraide.interpolate.Interpolate.NAME",
 }
 
-IMPORT_MODULES = ['coloraide', 'coloraide.algebra', 'coloraide.cat', 'coloraide.channels', 'coloraide.cmfs', 'coloraide.color', 'coloraide.compositing', 'coloraide.compositing.blend_modes', 'coloraide.compositing.porter_duff', 'coloraide.contrast', 'coloraide.contrast.lstar', 'coloraide.contrast.wcag21', 'coloraide.convert', 'coloraide.css.color_names', 'coloraide.css.parse', 'coloraide.css.serialize', 'coloraide.deprecate', 'coloraide.distance', 'coloraide.distance.delta_e_2000', 'coloraide.distance.delta_e_76', 'coloraide.distance.delta_e_94', 'coloraide.distance.delta_e_99o', 'coloraide.distance.delta_e_cam02', 'coloraide.distance.delta_e_cam16', 'coloraide.distance.delta_e_cmc', 'coloraide.distance.delta_e_hct', 'coloraide.distance.delta_e_helmlab', 'coloraide.distance.delta_e_hyab', 'coloraide.distance.delta_e_itp', 'coloraide.distance.delta_e_ok', 'coloraide.distance.delta_e_z', 'coloraide.easing', 'coloraide.everything', 'coloraide.filters', 'coloraide.filters.cvd', 'coloraide.filters.w3c_filter_effects', 'coloraide.gamut', 'coloraide.gamut.fit_hct_chroma', 'coloraide.gamut.fit_lch_chroma', 'coloraide.gamut.fit_minde_chroma', 'coloraide.gamut.fit_oklch_chroma', 'coloraide.gamut.fit_oklch_cubic', 'coloraide.gamut.fit_raytrace', 'coloraide.gamut.fit_scale', 'coloraide.gamut.fit_scale_luminance', 'coloraide.gamut.macadam_limits', 'coloraide.gamut.pointer', 'coloraide.gamut.tools', 'coloraide.gamut.visible_spectrum', 'coloraide.harmonies', 'coloraide.illuminants', 'coloraide.interpolate', 'coloraide.interpolate.bspline', 'coloraide.interpolate.bspline_natural', 'coloraide.interpolate.catmull_rom', 'coloraide.interpolate.continuous', 'coloraide.interpolate.css_linear', 'coloraide.interpolate.linear', 'coloraide.interpolate.monotone', 'coloraide.interpolate.spectral', 'coloraide.spaces', 'coloraide.spaces.a98_rgb', 'coloraide.spaces.a98_rgb_linear', 'coloraide.spaces.aces2065_1', 'coloraide.spaces.acescc', 'coloraide.spaces.acescct', 'coloraide.spaces.acescg', 'coloraide.spaces.cam02', 'coloraide.spaces.cam02_ucs', 'coloraide.spaces.cam16', 'coloraide.spaces.cam16_jmh', 'coloraide.spaces.cam16_ucs', 'coloraide.spaces.cmy', 'coloraide.spaces.cmyk', 'coloraide.spaces.cubehelix', 'coloraide.spaces.din99o', 'coloraide.spaces.display_p3', 'coloraide.spaces.display_p3_linear', 'coloraide.spaces.hct', 'coloraide.spaces.hellwig', 'coloraide.spaces.helmgen', 'coloraide.spaces.helmgenlch', 'coloraide.spaces.helmlab_metric', 'coloraide.spaces.hpluv', 'coloraide.spaces.hsi', 'coloraide.spaces.hsl', 'coloraide.spaces.hsl.css', 'coloraide.spaces.hsluv', 'coloraide.spaces.hsv', 'coloraide.spaces.hunter_lab', 'coloraide.spaces.hwb', 'coloraide.spaces.hwb.css', 'coloraide.spaces.ictcp', 'coloraide.spaces.ictcp.css', 'coloraide.spaces.igpgtg', 'coloraide.spaces.ipt', 'coloraide.spaces.jzazbz', 'coloraide.spaces.jzazbz.css', 'coloraide.spaces.jzczhz', 'coloraide.spaces.jzczhz.css', 'coloraide.spaces.lab', 'coloraide.spaces.lab.css', 'coloraide.spaces.lab_d65', 'coloraide.spaces.lch', 'coloraide.spaces.lch.css', 'coloraide.spaces.lch99o', 'coloraide.spaces.lch_d65', 'coloraide.spaces.lchuv', 'coloraide.spaces.luv', 'coloraide.spaces.msh', 'coloraide.spaces.munsell', 'coloraide.spaces.okhsl', 'coloraide.spaces.okhsv', 'coloraide.spaces.oklab', 'coloraide.spaces.oklab.css', 'coloraide.spaces.oklch', 'coloraide.spaces.oklch.css', 'coloraide.spaces.oklrab', 'coloraide.spaces.oklrch', 'coloraide.spaces.orgb', 'coloraide.spaces.prismatic', 'coloraide.spaces.prophoto_rgb', 'coloraide.spaces.prophoto_rgb_linear', 'coloraide.spaces.rec2020', 'coloraide.spaces.rec2020_linear', 'coloraide.spaces.rec2020_oetf', 'coloraide.spaces.rec2100_hlg', 'coloraide.spaces.rec2100_linear', 'coloraide.spaces.rec2100_pq', 'coloraide.spaces.rec709', 'coloraide.spaces.rec709_oetf', 'coloraide.spaces.rlab', 'coloraide.spaces.ryb', 'coloraide.spaces.scam', 'coloraide.spaces.srgb', 'coloraide.spaces.srgb.css', 'coloraide.spaces.srgb_linear', 'coloraide.spaces.sucs', 'coloraide.spaces.ucs', 'coloraide.spaces.xyb', 'coloraide.spaces.xyy', 'coloraide.spaces.xyz_d50', 'coloraide.spaces.xyz_d65', 'coloraide.spaces.zcam', 'coloraide.spaces.zcam_jmh', 'coloraide.spectrum', 'coloraide.temperature', 'coloraide.temperature.ohno_2013', 'coloraide.temperature.planck', 'coloraide.temperature.robertson_1968', 'coloraide.types', 'coloraide.util']
+IMPORT_MODULES = ['coloraide', 'coloraide.algebra', 'coloraide.cat', 'coloraide.channels', 'coloraide.cmfs', 'coloraide.color', 'coloraide.compositing', 'coloraide.compositing.blend_modes', 'coloraide.compositing.porter_duff', 'coloraide.contrast', 'coloraide.contrast.lstar', 'coloraide.contrast.wcag21', 'coloraide.convert', 'coloraide.css.color_names', 'coloraide.css.parse', 'coloraide.css.serialize', 'coloraide.deprecate', 'coloraide.distance', 'coloraide.distance.delta_e_2000', 'coloraide.distance.delta_e_76', 'coloraide.distance.delta_e_94', 'coloraide.distance.delta_e_99o', 'coloraide.distance.delta_e_cam02', 'coloraide.distance.delta_e_cam16', 'coloraide.distance.delta_e_cmc', 'coloraide.distance.delta_e_hct', 'coloraide.distance.delta_e_helmlab', 'coloraide.distance.delta_e_hyab', 'coloraide.distance.delta_e_itp', 'coloraide.distance.delta_e_ok', 'coloraide.distance.delta_e_z', 'coloraide.easing', 'coloraide.everything', 'coloraide.filters', 'coloraide.filters.cvd', 'coloraide.filters.w3c_filter_effects', 'coloraide.gamut', 'coloraide.gamut.fit_hct_chroma', 'coloraide.gamut.fit_lch_chroma', 'coloraide.gamut.fit_minde_chroma', 'coloraide.gamut.fit_oklch_chroma', 'coloraide.gamut.fit_oklch_cubic', 'coloraide.gamut.fit_raytrace', 'coloraide.gamut.fit_scale', 'coloraide.gamut.fit_scale_luminance', 'coloraide.gamut.macadam_limits', 'coloraide.gamut.pointer', 'coloraide.gamut.tools', 'coloraide.gamut.visible_spectrum', 'coloraide.harmonies', 'coloraide.illuminants', 'coloraide.interpolate', 'coloraide.interpolate.bspline', 'coloraide.interpolate.bspline_natural', 'coloraide.interpolate.catmull_rom', 'coloraide.interpolate.continuous', 'coloraide.interpolate.css_linear', 'coloraide.interpolate.linear', 'coloraide.interpolate.monotone', 'coloraide.interpolate.spectral', 'coloraide.spaces', 'coloraide.spaces.a98_rgb', 'coloraide.spaces.a98_rgb_linear', 'coloraide.spaces.aces2065_1', 'coloraide.spaces.acescc', 'coloraide.spaces.acescct', 'coloraide.spaces.acescg', 'coloraide.spaces.cam02', 'coloraide.spaces.cam02_ucs', 'coloraide.spaces.cam16', 'coloraide.spaces.cam16_jmh', 'coloraide.spaces.cam16_ucs', 'coloraide.spaces.cmy', 'coloraide.spaces.cmyk', 'coloraide.spaces.cubehelix', 'coloraide.spaces.din99o', 'coloraide.spaces.display_p3', 'coloraide.spaces.display_p3_linear', 'coloraide.spaces.hct', 'coloraide.spaces.hellwig', 'coloraide.spaces.helmgen', 'coloraide.spaces.helmgenlch', 'coloraide.spaces.helmlab_metric', 'coloraide.spaces.hpluv', 'coloraide.spaces.hsi', 'coloraide.spaces.hsl', 'coloraide.spaces.hsl.css', 'coloraide.spaces.hsluv', 'coloraide.spaces.hsv', 'coloraide.spaces.hunter_lab', 'coloraide.spaces.hwb', 'coloraide.spaces.hwb.css', 'coloraide.spaces.ictcp', 'coloraide.spaces.ictcp.css', 'coloraide.spaces.igpgtg', 'coloraide.spaces.ipt', 'coloraide.spaces.jzazbz', 'coloraide.spaces.jzazbz.css', 'coloraide.spaces.jzczhz', 'coloraide.spaces.jzczhz.css', 'coloraide.spaces.lab', 'coloraide.spaces.lab.css', 'coloraide.spaces.lab_d65', 'coloraide.spaces.lch', 'coloraide.spaces.lch.css', 'coloraide.spaces.lch99o', 'coloraide.spaces.lch_d65', 'coloraide.spaces.lchuv', 'coloraide.spaces.luv', 'coloraide.spaces.msh', 'coloraide.spaces.okhsl', 'coloraide.spaces.okhsv', 'coloraide.spaces.oklab', 'coloraide.spaces.oklab.css', 'coloraide.spaces.oklch', 'coloraide.spaces.oklch.css', 'coloraide.spaces.oklrab', 'coloraide.spaces.oklrch', 'coloraide.spaces.orgb', 'coloraide.spaces.prismatic', 'coloraide.spaces.prophoto_rgb', 'coloraide.spaces.prophoto_rgb_linear', 'coloraide.spaces.rec2020', 'coloraide.spaces.rec2020_linear', 'coloraide.spaces.rec2020_oetf', 'coloraide.spaces.rec2100_hlg', 'coloraide.spaces.rec2100_linear', 'coloraide.spaces.rec2100_pq', 'coloraide.spaces.rec709', 'coloraide.spaces.rec709_oetf', 'coloraide.spaces.rlab', 'coloraide.spaces.ryb', 'coloraide.spaces.scam', 'coloraide.spaces.srgb', 'coloraide.spaces.srgb.css', 'coloraide.spaces.srgb_linear', 'coloraide.spaces.sucs', 'coloraide.spaces.ucs', 'coloraide.spaces.xyb', 'coloraide.spaces.xyy', 'coloraide.spaces.xyz_d50', 'coloraide.spaces.xyz_d65', 'coloraide.spaces.zcam', 'coloraide.spaces.zcam_jmh', 'coloraide.spectrum', 'coloraide.temperature', 'coloraide.temperature.ohno_2013', 'coloraide.temperature.planck', 'coloraide.temperature.robertson_1968', 'coloraide.types', 'coloraide.util']
 IMPORT_CHECK = r"(?<![\w.])(?:coloraide)\."
 IMPORT_STATEMENT = "import " + ", ".join(IMPORT_MODULES)
 
 COLORAIDE_HELP = [
-    "# coloraide - مكتبة coloraide للغة APL",
+    "# coloraide - مكتبة coloraide — مكتبة coloraide للغة APL للغة APL",
 ]
 
 _COLORAIDE_TOKEN = re.compile(
