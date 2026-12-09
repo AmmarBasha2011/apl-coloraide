@@ -1,20 +1,20 @@
 {
-  "name": "coloraide",
-  "package": "coloraide",
-  "version": "1.0.0",
-  "title": "مكتبة coloraide — مكتبة coloraide للغة APL للغة APL",
-  "description": "مكتبة coloraide للغة APL. كلمات عربية للغة APL تلف حزمة coloraide.",
-  "entry": "coloraide_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "coloraide"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "coloraide"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-coloraide"
+ "name": "coloraide",
+ "package": "coloraide",
+ "version": "1.0.0",
+ "title": "مكتبة coloraide للغة APL",
+ "description": "مكتبة coloraide للغة APL. كلمات عربية للغة APL تلف حزمة coloraide.",
+ "entry": "coloraide_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "coloraide"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "coloraide"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-coloraide"
 }
